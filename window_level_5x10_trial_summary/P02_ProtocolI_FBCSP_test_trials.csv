@@ -1,0 +1,3 @@
+recording,method,selected_parameter,trial_id,cue_sample,true_class,n_windows,n_predicted_relax,n_predicted_walk,n_correct_windows,within_trial_window_accuracy
+P02_ProtocolI,FBCSP,4,16,109543,RELAX,6,0,6,0,0.0
+P02_ProtocolI,FBCSP,4,2,43243,WALK,6,6,0,0,0.0

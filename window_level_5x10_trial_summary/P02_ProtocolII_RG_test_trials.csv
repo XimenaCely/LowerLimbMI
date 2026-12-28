@@ -1,0 +1,3 @@
+recording,method,selected_parameter,trial_id,cue_sample,true_class,n_windows,n_predicted_relax,n_predicted_walk,n_correct_windows,within_trial_window_accuracy
+P02_ProtocolII,RG,auto,16,103713,RELAX,6,6,0,6,1.0
+P02_ProtocolII,RG,auto,2,36453,WALK,6,3,3,3,0.5

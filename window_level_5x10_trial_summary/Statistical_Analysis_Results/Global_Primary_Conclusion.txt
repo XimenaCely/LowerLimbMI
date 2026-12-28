@@ -1,0 +1,6 @@
+PRIMARY OUTCOME: BALANCED ACCURACY
+Alternative hypothesis: Protocol II > Protocol I
+
+Global intersection-union p-value: 0.672494
+Significance level: 0.05
+Global result: Not significant
